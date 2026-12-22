@@ -1,0 +1,18 @@
+{
+  "title": "APM p95 latency threshold exceeded",
+  "service": "sample-service",
+  "resource": "/api/sample-operation",
+  "window": "last 5 minutes",
+  "threshold_ms": 8000,
+  "p95_ms": 8365,
+  "observed_count": 1,
+  "trace_summaries": [
+    "Synthetic demo: p95 response latency exceeded the configured threshold."
+  ],
+  "error_samples": [
+    "env:demo",
+    "team:example"
+  ],
+  "monitor_url": null,
+  "alert_id": "synthetic-alert-001"
+}
